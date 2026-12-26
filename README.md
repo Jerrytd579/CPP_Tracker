@@ -2,6 +2,24 @@
 
 CPP Tracker 0.2.0 measures room occupancy for **one rat under a fixed overhead camera**. Video processing runs on your computer. The interface uses white panels with dark text.
 
+## What is a CPP experiment?
+
+Imagine a rat exploring two connected chambers. One has striped walls and the other has plain gray walls. If the rat later spends more time on the striped side, was it attracted to the stripes all along, or did something it experienced there change its choice?
+
+**Conditioned place preference (CPP)** is a behavioral neuroscience experiment that asks how an animal learns to associate a place with an experience. In this form of Pavlovian learning, features such as wall patterns and floor textures can become cues that predict an outcome. Researchers use the animal's later choices to study how memories of reward or aversion guide approach and avoidance. [Bardo and Bevins review the neuroscience and limitations of CPP](https://pubmed.ncbi.nlm.nih.gov/11255927/).
+
+| Phase | What happens | Why it matters for scoring |
+| --- | --- | --- |
+| **Pretest** | The animal explores the connected chambers freely. | Measure any initial side preference before pairing. |
+| **Conditioning** | One distinctive chamber is paired with an experience, such as access to a food reward. A comparison chamber is associated with a control condition. | Record which chamber was paired for each animal. Time spent in a closed chamber cannot establish a free choice. |
+| **Test** | The animal can choose between the chambers again, typically without the original reward present. | Compare time in the paired chamber with baseline and the relevant control condition. |
+
+A shift toward the paired chamber can support an interpretation of conditioned preference. A shift away can suggest **conditioned place aversion (CPA)**. Existing side bias, novelty, differences in exploration and tracking loss can affect the result. The video records where the rat spent time. It cannot directly measure pleasure, dopamine release or the activity of a neural circuit. See the [NINDS overview of a CPP screen](https://pspp.ninds.nih.gov/TestDescription/TestCPP) and [review of methods for quantifying CPP](https://pmc.ncbi.nlm.nih.gov/articles/PMC10484009/).
+
+**Worked example with hypothetical data.** Suppose Striped was the paired chamber for one rat. In two fully tracked 600-second sessions, it spent 240 seconds there before conditioning and 330 seconds there afterward. The change was **+90 seconds**, from 40% to 55% of the session, or **+15 percentage points**. This describes one animal. A study-level conclusion requires the experimental design, controls and analysis plan.
+
+CPP Tracker provides the room times for each recording. Keep a separate key mapping each animal and session to its paired chamber, especially if assignments are counterbalanced. Compare the corresponding `summary.csv` rows and check `Outside` and `Untracked` before interpreting a difference. The demo contains one simulated session with no conditioning history. Its room totals alone say nothing about learned preference.
+
 ## Start on Windows
 
 1. Install **64-bit Python 3.12** from https://www.python.org/downloads/windows/ . Include the Python launcher when installing. Python 3.11 and 3.13 are also supported by the launcher.
