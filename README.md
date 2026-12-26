@@ -392,4 +392,8 @@ Launch `dist\CPP_Tracker\CPP_Tracker.exe`. Copy the **entire** `dist\CPP_Tracker
 | [tools/](tools/) and [demo/](demo/) | Render sprites, generate synthetic video and labels, compare results and provide examples |
 | [tests/](tests/) | Run the six automated test modules and retain the original test log |
 
-For implementation details, limitations, reproducible failure cases and proposed regression tests, see the [full code review](CODE_REVIEW.md). The original Windows source archive did not include a project license. No license has been added here.
+For implementation details, limitations, reproducible failure cases and proposed regression tests, see the [full code review](CODE_REVIEW.md).
+
+## License
+
+CPP Tracker is licensed under the [MIT License](LICENSE). Third-party dependencies retain their own licenses.
