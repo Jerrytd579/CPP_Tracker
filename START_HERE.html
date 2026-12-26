@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPP Tracker · Windows quick start</title>
+<style>
+:root { color-scheme:light; font:16px/1.55 'Segoe UI',Arial,sans-serif; background:#fff; color:#222822; }
+body { margin:0; } main { max-width:1000px; margin:auto; padding:46px 26px 56px; }
+h1,h2 { line-height:1.17; letter-spacing:-.02em; } h1 { margin:0 0 .35em; font-size:2.5rem; } h2 { margin:2em 0 .6em; font-size:1.5rem; }
+p,li { max-width:82ch; } li { margin:.45rem 0; } a { color:#185738; text-underline-offset:3px; } a:focus-visible { outline:2px solid #245e3c; }
+code { background:#f1f4f0; padding:.1em .32em; border-radius:3px; font-size:.94em; }
+figure { margin:1.2rem 0; } img,video { display:block; width:100%; height:auto; border:1px solid #d5dbd3; border-radius:7px; box-sizing:border-box; }
+figcaption { color:#4c574f; margin-top:.45em; } table { border-collapse:collapse; width:100%; } td,th { text-align:left; padding:.65em .8em; border-bottom:1px solid #d7ded6; } th { background:#f0f3ef; }
+header { border-bottom:1px solid #d6dcd5; padding-bottom:1rem; } header p { margin:.4rem 0; } .launch { color:#17472f; }
+</style>
+</head>
+<body><main>
+<header><h1>CPP Tracker</h1><p>Windows quick start · Version 0.2.0</p><p>Measure how long a rat’s body center spends in each chamber, then click any visit to check the video.</p></header>
+<h2>Launch on Windows</h2>
+<ol><li>Install 64-bit Python 3.12 with the Python launcher. <a href="https://www.python.org/downloads/windows/">Python for Windows</a></li><li>Extract the ZIP and open its <code>CPP_Tracker</code> folder. Double-click <strong class="launch">START_WINDOWS.bat</strong>. The first launch downloads the required packages.</li><li>Click <strong>Try demo</strong>, then <strong>Analyze selected interval</strong>. Click a row in the table to play that visit. Playback pauses at the end of the visit.</li></ol>
+<figure><img src="demo/app_screenshot.png" width="1440" height="960" alt="White tracker interface with both chamber outlines, a pink center marker and the sequential visit table."><figcaption>The included 90-second simulation produces seven visits, with about 48 seconds in Striped and 42 seconds in Gray.</figcaption></figure>
+<h2>Join the two rooms at the doorway</h2>
+<p>Click <strong>Import video</strong>. On <strong>Rooms</strong>, choose <strong>Draw room rectangle</strong> for each chamber. Leave <strong>Snap edges while drawing</strong> checked. Bring the second room’s edge to the first until a green guide appears, then release the mouse.</p>
+<p><strong>For a video you already scored</strong>, use <strong>Open results</strong> to open its <code>session.json</code>. Select a room, choose <strong>Snap selected edges</strong>, then <strong>Analyze selected interval</strong>. If the gap is wider, choose <strong>Redraw selected</strong> and drag closer to the neighboring edge. <strong>Undo room change</strong> restores the prior geometry.</p>
+<p>A center on a shared edge belongs to exactly one room. If you leave an area of the tracking arena unassigned, time there still appears as <strong>Outside</strong>, including brief visits.</p>
+<h2>Measure the rat and floor brightness</h2>
+<ol><li>On <strong>Detection</strong>, choose the light-rat or dark-rat method that matches the video.</li><li>Click <strong>Sample rat</strong> and drag a small rectangle inside the body. Click <strong>Sample floor</strong> and drag over a nearby patch of floor. Each readout shows the median, mean and range from the original pixels. Black is 0 and white is 255.</li><li>Click <strong>Use suggested cutoff</strong> to see the detection mask. Check that it follows the torso in both rooms. Drag the threshold, body-area and tail-filter sliders to refine it, or type exact values in the adjacent fields.</li></ol>
+<figure><img src="demo/detection_screenshot.png" width="1440" height="960" alt="The Detection tab displays sampled rat and floor brightness, the grayscale scale and a suggested cutoff."></figure>
+<p>For a patterned floor, the optional <strong>Empty-arena difference</strong> method uses an image from the same overhead camera with the arena empty. In that mode the sampler reports the brightness change relative to the image.</p>
+<h2>Set the experiment interval</h2>
+<p>On <strong>Timing</strong>, drag <strong>Video start</strong> and <strong>Video end</strong> or type the exact times. Then click <strong>Analyze selected interval</strong>. Timestamps refer to the original video.</p>
+<table><thead><tr><th>Portion of a 25-minute video</th><th>Start</th><th>End</th></tr></thead><tbody><tr><td>First 20 minutes</td><td>00:00</td><td>20:00</td></tr><tr><td>20 minutes after minute five</td><td>05:00</td><td>25:00</td></tr></tbody></table>
+<p>For a live session, choose the camera number and click <strong>Connect</strong>. Define the rooms and check detection. Set <strong>Live duration</strong>, for example <code>20:00</code>, and choose <strong>Start live recording</strong>. It automatically stops and saves the video and results when the duration is reached.</p>
+<h2>Test footage</h2>
+<p>The original simulation and its independently generated room labels are in the <code>demo</code> folder. <a href="demo/cpp_demo_90s.mp4">Open the 90-second demo video</a>.</p>
+<p>For a real example, Urien and colleagues’ preconditioning video shows one rat moving freely between two chambers. The video includes the authors’ room outlines and center marker. <a href="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e891/8438376/7ee20ec6342a/BioProtoc-7-21-2595-m001-pmcvs_normal.mp4">Download the real rat recording (MP4)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5718366/">Source article, Video 1</a>.</p>
+<p>For that real MP4, choose <strong>Import video</strong>, then <strong>Rooms → Load setup</strong> and select <code>demo/real_video_setup.json</code>. Click <strong>Analyze selected interval</strong> to try its first two minutes with the measured cutoff and joined room boundaries.</p>
+<p><a href="README.md">Full instructions and export formats</a> · <a href="VALIDATION.md">Test results and measurement limits</a></p>
+</main></body></html>

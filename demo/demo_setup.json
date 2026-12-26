@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "image_size": [
+    1280,
+    720
+  ],
+  "zones": [
+    {
+      "name": "Striped",
+      "x1": 80,
+      "y1": 82,
+      "x2": 640,
+      "y2": 638
+    },
+    {
+      "name": "Gray",
+      "x1": 640,
+      "y1": 82,
+      "x2": 1200,
+      "y2": 638
+    }
+  ],
+  "tracking": {
+    "mode": "light",
+    "threshold": 155,
+    "min_area": 600,
+    "max_area": 20000,
+    "opening": 9,
+    "ambiguity_ratio": 0.7,
+    "max_gap_s": 0.5
+  },
+  "background_path": null,
+  "start": "00:00",
+  "end": "90",
+  "live_duration": "20:00"
+}

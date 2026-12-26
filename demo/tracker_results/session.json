@@ -1,0 +1,49 @@
+{
+  "source_video": "../cpp_demo_90s.mp4",
+  "requested_start_s": 0,
+  "requested_end_s": 90,
+  "effective_end_s": 90,
+  "capture_gaps": [],
+  "completed": true,
+  "cancelled": false,
+  "timing": "Video presentation timestamps (PTS)",
+  "width": 1280,
+  "height": 720,
+  "nominal_fps": 24.0,
+  "tracking_settings": {
+    "mode": "light",
+    "threshold": 155,
+    "min_area": 600,
+    "max_area": 20000,
+    "opening": 9,
+    "ambiguity_ratio": 0.7,
+    "max_gap_s": 0.5
+  },
+  "analyzed_seconds": 90.0,
+  "zones": [
+    {
+      "name": "Striped",
+      "x1": 80,
+      "y1": 82,
+      "x2": 640,
+      "y2": 638
+    },
+    {
+      "name": "Gray",
+      "x1": 640,
+      "y1": 82,
+      "x2": 1200,
+      "y2": 638
+    }
+  ],
+  "totals_seconds": {
+    "Striped": 47.95833333333333,
+    "Gray": 42.04166666666667,
+    "Outside": 0.0,
+    "Untracked": 0.0,
+    "Ambiguous": 0.0
+  },
+  "interval_convention": "[start, end); video-relative seconds",
+  "center_definition": "Centroid of segmented body after morphological opening; not pose-estimated anatomical center",
+  "software_version": "0.2.0"
+}

@@ -1,0 +1,73 @@
+test_difference_mode_matches_detector_even_for_darker_rat (test_calibration.CalibrationTests.test_difference_mode_matches_detector_even_for_darker_rat) ... ok
+test_overlap_is_reported_instead_of_claiming_a_clean_separation (test_calibration.CalibrationTests.test_overlap_is_reported_instead_of_claiming_a_clean_separation) ... ok
+test_patch_statistics_use_grayscale_pixels (test_calibration.CalibrationTests.test_patch_statistics_use_grayscale_pixels) ... ok
+test_single_pixel_and_reversed_drag_at_edges (test_calibration.CalibrationTests.test_single_pixel_and_reversed_drag_at_edges) ... ok
+test_snap_eliminates_gap_without_suppressing_outside_or_time (test_calibration.CalibrationTests.test_snap_eliminates_gap_without_suppressing_outside_or_time) ... ok
+test_stacked_rooms_and_intentional_distant_gap (test_calibration.CalibrationTests.test_stacked_rooms_and_intentional_distant_gap) ... ok
+test_suggestion_handles_light_dark_and_wrong_direction (test_calibration.CalibrationTests.test_suggestion_handles_light_dark_and_wrong_direction) ... ok
+test_auto_stop_exact_duration_and_export (test_capture.CaptureTests.test_auto_stop_exact_duration_and_export) ... ok
+test_deadline_closes_file_even_if_camera_read_stalls (test_capture.CaptureTests.test_deadline_closes_file_even_if_camera_read_stalls) ... ok
+test_drawing_snaps_shared_edge_and_outer_heights (test_controls.ControlTests.test_drawing_snaps_shared_edge_and_outer_heights) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_interval_sliders_and_typed_fractional_times (test_controls.ControlTests.test_interval_sliders_and_typed_fractional_times) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_live_duration_slider_and_manual_values_outside_initial_range (test_controls.ControlTests.test_live_duration_slider_and_manual_values_outside_initial_range) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_live_preview_is_frozen_for_sample_and_escape_restores_controls (test_controls.ControlTests.test_live_preview_is_frozen_for_sample_and_escape_restores_controls) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_mouse_sample_uses_original_frame_even_with_mask_and_overlays (test_controls.ControlTests.test_mouse_sample_uses_original_frame_even_with_mask_and_overlays) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_old_background_session_can_be_reviewed_and_reference_relinked (test_controls.ControlTests.test_old_background_session_can_be_reviewed_and_reference_relinked) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_old_session_can_be_reopened_snapped_and_analyzed_over_same_interval (test_controls.ControlTests.test_old_session_can_be_reopened_snapped_and_analyzed_over_same_interval) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_slider_click_jumps_and_exact_text_stays_exact (test_controls.ControlTests.test_slider_click_jumps_and_exact_text_stays_exact) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_snap_existing_undo_and_redraw_keep_room_name (test_controls.ControlTests.test_snap_existing_undo_and_redraw_keep_room_name) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_snapping_can_be_disabled_and_saved_setup_restores_it (test_controls.ControlTests.test_snapping_can_be_disabled_and_saved_setup_restores_it) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_white_window_table_and_video_surround (test_controls.ControlTests.test_white_window_table_and_video_surround) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_ambiguous_candidates_flagged (test_core.CoreTests.test_ambiguous_candidates_flagged) ... ok
+test_csv_totals_export (test_core.CoreTests.test_csv_totals_export) ... ok
+test_dark_and_background (test_core.CoreTests.test_dark_and_background) ... ok
+test_fractional_intervals_no_time_lost (test_core.CoreTests.test_fractional_intervals_no_time_lost) ... ok
+test_gap_not_merged (test_core.CoreTests.test_gap_not_merged) ... ok
+test_half_open_shared_border (test_core.CoreTests.test_half_open_shared_border) ... ok
+test_live_capture_gap_is_untracked (test_core.CoreTests.test_live_capture_gap_is_untracked) ... ok
+test_reject_overlap_and_names (test_core.CoreTests.test_reject_overlap_and_names) ... ok
+test_stationary_detection_does_not_disappear (test_core.CoreTests.test_stationary_detection_does_not_disappear) ... ok
+test_time_parser (test_core.CoreTests.test_time_parser) ... ok
+test_demo_setup_and_threaded_analysis (test_ui.UITests.test_demo_setup_and_threaded_analysis) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_drawn_rectangle_uses_video_coordinates (test_ui.UITests.test_drawn_rectangle_uses_video_coordinates) ... This plugin does not support propagateSizeHints()
+ok
+test_setup_edit_invalidates_old_results (test_ui.UITests.test_setup_edit_invalidates_old_results) ... This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+ok
+test_camera_sidecar_preserves_untracked_gaps_on_reanalysis (test_video.VideoTests.test_camera_sidecar_preserves_untracked_gaps_on_reanalysis) ... ok
+test_cancel_is_marked_partial (test_video.VideoTests.test_cancel_is_marked_partial) ... ok
+test_cropped_occupancy_uses_pts (test_video.VideoTests.test_cropped_occupancy_uses_pts) ... ok
+test_end_clamped_to_real_file (test_video.VideoTests.test_end_clamped_to_real_file) ... ok
+test_invalid_crop (test_video.VideoTests.test_invalid_crop) ... ok
+test_seek_picks_frame_covering_timestamp (test_video.VideoTests.test_seek_picks_frame_covering_timestamp) ... ok
+test_vfr_pts_and_final_duration (test_video.VideoTests.test_vfr_pts_and_final_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 3.910s
+
+OK

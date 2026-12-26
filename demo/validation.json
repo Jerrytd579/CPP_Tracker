@@ -1,0 +1,13 @@
+{
+  "synthetic_only": true,
+  "video": "cpp_demo_90s.mp4",
+  "duration_s": 90,
+  "frame_intervals": 2160,
+  "visits": 7,
+  "tracked_percent": 100,
+  "max_boundary_error_s": 0.041666666666671404,
+  "mean_body_origin_error_px": 2.81291558157398,
+  "p95_body_origin_error_px": 3.3154007491711726,
+  "crop_10_to_70_total_s": 60.0,
+  "limitations": "Synthetic trajectory comparison, not accuracy validation on experimental footage. Rendered body origin and segmented centroid are different center definitions."
+}

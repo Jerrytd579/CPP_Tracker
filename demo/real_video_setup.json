@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "image_size": [640, 360],
+  "zones": [
+    {"name": "Left", "x1": 14, "y1": 16, "x2": 303, "y2": 340},
+    {"name": "Right", "x1": 303, "y1": 16, "x2": 626, "y2": 340}
+  ],
+  "tracking": {
+    "mode": "light",
+    "threshold": 92,
+    "min_area": 250,
+    "max_area": 30000,
+    "opening": 7,
+    "ambiguity_ratio": 0.7,
+    "max_gap_s": 0.5
+  },
+  "background_path": null,
+  "start": "00:00",
+  "end": "02:00",
+  "live_duration": "20:00",
+  "snap_edges": true
+}
