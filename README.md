@@ -14,14 +14,6 @@ https://github.com/user-attachments/assets/eddbf0f7-21d0-49db-8e31-340ea9451bd1
 
 Watch the pink cross at the doorway. At **15.52 s** in the source recording, it enters the right chamber and the second visit begins. Over the first two minutes, CPP Tracker measured **66 s on the left** and **54 s on the right** across **six visits**.
 
-<details>
-<summary>Watch the first crossing as a GIF (6.8 seconds)</summary>
-
-![CPP Tracker follows the rat from Left to Right. The pink cross passes the shared boundary and the room label changes at 15.52 seconds.](docs/real-footage.gif)
-
-</details>
-
-*Footage from [Urien et al., Video 1 (2017)](https://bio-protocol.org/en/bpdetail?id=2595&type=0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The orange dot is in the original video. CPP Tracker adds the pink cross and colored room outlines.*
 
 The tracker measures **position, occupancy and visits**. A rat that stays still can continue to be detected. A chamber entry means the **center** crossed the boundary, even if some of the animal is still in the other chamber. This version does not estimate pose or distinguish multiple animals. Path length, velocity, preference indices and statistical comparisons require separate analysis.
 
@@ -45,6 +37,13 @@ A shift toward the paired chamber can support an interpretation of conditioned p
 **Worked example with hypothetical data.** Suppose Striped was the paired chamber for one rat. In two fully tracked 600-second sessions, it spent 240 seconds there before conditioning and 330 seconds there afterward. The change was **+90 seconds**, from 40% to 55% of the session, or **+15 percentage points**. This describes one animal. A study-level conclusion requires the experimental design, controls and analysis plan.
 
 CPP Tracker provides the room times for each recording. Keep a separate key mapping each animal and session to its paired chamber, especially if assignments are counterbalanced. Compare the corresponding `summary.csv` rows and check `Outside` and `Untracked` before interpreting a difference. The demo contains one simulated session with no conditioning history. Its room totals alone say nothing about learned preference.
+
+<summary>Watch the first crossing as a GIF (6.8 seconds)</summary>
+
+![CPP Tracker follows the rat from Left to Right. The pink cross passes the shared boundary and the room label changes at 15.52 seconds.](docs/real-footage.gif)
+
+
+*Footage from [Urien et al., Video 1 (2017)](https://bio-protocol.org/en/bpdetail?id=2595&type=0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The orange dot is in the original video. CPP Tracker adds the pink cross and colored room outlines.*
 
 ## Install on Windows
 
