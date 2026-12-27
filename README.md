@@ -38,8 +38,6 @@ A shift toward the paired chamber can support an interpretation of conditioned p
 
 CPP Tracker provides the room times for each recording. Keep a separate key mapping each animal and session to its paired chamber, especially if assignments are counterbalanced. Compare the corresponding `summary.csv` rows and check `Outside` and `Untracked` before interpreting a difference. The demo contains one simulated session with no conditioning history. Its room totals alone say nothing about learned preference.
 
-<summary>Watch the first crossing as a GIF (6.8 seconds)</summary>
-
 ![CPP Tracker follows the rat from Left to Right. The pink cross passes the shared boundary and the room label changes at 15.52 seconds.](docs/real-footage.gif)
 
 
