@@ -6,9 +6,22 @@
 
 [Scoring rules](#how-scoring-works) · [Setup files](#setup-files) · [Tests](#testing-and-reproducibility) · [Windows build](#build-a-windows-application) · [Troubleshooting](#troubleshooting) · [Source guide](#source-guide)
 
-![CPP Tracker showing the two chambers, the detected center in Gray, room totals and a seven-visit table](demo/app_screenshot.png)
+## Tracking real footage
 
-*Version 0.2.0, showing the included synthetic recording. The pink cross marks the centroid used for scoring. The colored outlines are the room boundaries.*
+https://github.com/user-attachments/assets/eddbf0f7-21d0-49db-8e31-340ea9451bd1
+
+[Download the 36-second walkthrough (MP4)](docs/real-footage.mp4?raw=1) · [Reproduce this run](#check-real-footage)
+
+Watch the pink cross at the doorway. At **15.52 s** in the source recording, it enters the right chamber and the second visit begins. Over the first two minutes, CPP Tracker measured **66 s on the left** and **54 s on the right** across **six visits**.
+
+<details>
+<summary>Watch the first crossing as a GIF (6.8 seconds)</summary>
+
+![CPP Tracker follows the rat from Left to Right. The pink cross passes the shared boundary and the room label changes at 15.52 seconds.](docs/real-footage.gif)
+
+</details>
+
+*Footage from [Urien et al., Video 1 (2017)](https://bio-protocol.org/en/bpdetail?id=2595&type=0), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The orange dot is in the original video. CPP Tracker adds the pink cross and colored room outlines.*
 
 The tracker measures **position, occupancy and visits**. A rat that stays still can continue to be detected. A chamber entry means the **center** crossed the boundary, even if some of the animal is still in the other chamber. This version does not estimate pose or distinguish multiple animals. Path length, velocity, preference indices and statistical comparisons require separate analysis.
 
@@ -72,6 +85,10 @@ The OpenCV package is headless because Qt draws the application window. The laun
 ## Try the demo
 
 The [90-second MP4](demo/cpp_demo_90s.mp4) is a 1280 × 720 simulation at 24 frames per second. It shows an animated rat pausing, moving and crossing a central doorway. **Try demo** loads the movie and [matching setup](demo/demo_setup.json) together.
+
+![CPP Tracker showing the two chambers, the detected center in Gray, room totals and a seven-visit table](demo/app_screenshot.png)
+
+*Version 0.2.0, showing the included synthetic recording. The pink cross marks the centroid used for scoring. The colored outlines are the room boundaries.*
 
 1. Select **Analyze selected interval**. A complete run covers 2,160 frame intervals and seven visits.
 2. Click the second row, **Gray**. Playback starts near 14.042 s and pauses near 34.083 s. Use **0.25×** or **Next frame** to inspect the crossing.
@@ -349,7 +366,12 @@ blender -b -t 4 --python tools/render_rat.py
 
 ### Check real footage
 
-The included [real-video setup](demo/real_video_setup.json) refers to the 640 × 360 preconditioning clip in [Urien et al., Video 1, *Bio-protocol* (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718366/). The original article describes conditioned place aversion. The real video is separate from this repository. To reproduce the example, import the [authors' MP4](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e891/8438376/7ee20ec6342a/BioProtoc-7-21-2595-m001-pmcvs_normal.mp4), load the setup and analyze its first two minutes.
+The [walkthrough](#tracking-real-footage) uses the preconditioning phase of a conditioned place aversion study by [Urien et al., *Bio-protocol* (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5718366/). To repeat the analysis, use the original overhead video as input. The walkthrough includes the desktop controls and tracking overlays.
+
+1. Download [Video 1 from the authors (MP4, 148 MB)](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e891/8438376/7ee20ec6342a/BioProtoc-7-21-2595-m001-pmcvs_normal.mp4) and select **Import video**. Check that the source is 640 × 360.
+2. Choose **Rooms → Load setup** and open [`demo/real_video_setup.json`](demo/real_video_setup.json). The rooms share an edge at x = 303.
+3. On **Timing**, check that the interval runs from **00:00** to **02:00**. Select **Analyze selected interval**. The run covers 3,000 frames at 25 fps and produces three visits per room.
+4. Click **visit 4** to replay the right chamber from **49.28 s** to **64.84 s**. Choose **Export CSV + session** to save the measurements.
 
 The [original validation record](VALIDATION.md) reports that an eight-pixel gap at the doorway yielded 1.00 s of `Outside` across five visits. Snapping the right room to the left room moved that second into the right chamber. Both layouts accounted for 120 seconds. This illustrates how a scoring boundary changes the measurement. No independent manual labels accompany the real clip.
 
@@ -397,3 +419,5 @@ For implementation details, limitations, reproducible failure cases and proposed
 ## License
 
 CPP Tracker is licensed under the [MIT License](LICENSE). Third-party dependencies retain their own licenses.
+
+The [walkthrough and GIF](#tracking-real-footage) include excerpts from Video 1 by [Urien et al. (2017)](https://doi.org/10.21769/BioProtoc.2595), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Both show CPP Tracker’s overlays. The walkthrough also adds captions and close-ups.

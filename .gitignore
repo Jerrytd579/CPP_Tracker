@@ -21,7 +21,7 @@ Desktop.ini
 *.exe
 *.zip
 
-# Local recordings, setups and analysis results. Only the supplied demo is tracked.
+# Local recordings, setups and analysis results. Allow only the named examples.
 *.mp4
 *.m4v
 *.avi
@@ -39,6 +39,7 @@ cpp_results_*/
 /data/
 /scratch/
 /demo_long/
+!/docs/real-footage.mp4
 !/demo/cpp_demo_90s.mp4
 !/demo/demo_setup.json
 !/demo/real_video_setup.json
